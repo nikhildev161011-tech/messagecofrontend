@@ -1,23 +1,33 @@
 {
   "cli": {
-    "version": ">= 13.0.0"
+    "version": ">= 13.0.0",
+    "appVersionSource": "remote"
   },
   "build": {
     "preview": {
+      "distribution": "internal",
       "env": {
-        "EXPO_ANDROID_GRADLE_JAVA_VERSION": "21"
+        "EXPO_ANDROID_GRADLE_JAVA_VERSION": "21",
+        "ORG_GRADLE_PROJECT_org.gradle.jvmargs": "-Xmx4g -XX:MaxMetaspaceSize=1g"
       },
       "android": {
-        "buildType": "apk"
+        "buildType": "apk",
+        "gradleCommand": ":app:assembleRelease"
       }
     },
     "production": {
+      "autoIncrement": true,
       "env": {
-        "EXPO_ANDROID_GRADLE_JAVA_VERSION": "21"
+        "EXPO_ANDROID_GRADLE_JAVA_VERSION": "21",
+        "ORG_GRADLE_PROJECT_org.gradle.jvmargs": "-Xmx4g -XX:MaxMetaspaceSize=1g"
       },
       "android": {
-        "buildType": "app-bundle"
+        "buildType": "app-bundle",
+        "gradleCommand": ":app:bundleRelease"
       }
     }
+  },
+  "submit": {
+    "production": {}
   }
 }
