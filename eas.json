@@ -4,11 +4,17 @@
   },
   "build": {
     "preview": {
+      "env": {
+        "EXPO_ANDROID_GRADLE_JAVA_VERSION": "21"
+      },
       "android": {
         "buildType": "apk"
       }
     },
     "production": {
+      "env": {
+        "EXPO_ANDROID_GRADLE_JAVA_VERSION": "21"
+      },
       "android": {
         "buildType": "app-bundle"
       }
