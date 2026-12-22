@@ -32,7 +32,15 @@
       "expo-sharing",
       "expo-audio",
       "expo-video",
-      "./plugin/disable-minify.js"
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": false,
+            "enableShrinkResourcesInReleaseBuilds": false
+          }
+        }
+      ]
     ],
     "extra": {
       "eas": {
