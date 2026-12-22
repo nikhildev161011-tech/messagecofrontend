@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "frontend",
-    "slug": "frontend",
+    "name": "MessageCo",
+    "slug": "messageco",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/iconn.png",
@@ -22,7 +22,7 @@
         "android.permission.FOREGROUND_SERVICE",
         "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
       ],
-      "package": "com.nikhildev16.frontend"
+      "package": "com.nikhildev16.messageco"
     },
     "web": {
       "favicon": "./assets/iconn.png"
